@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Demo IT services company website - internship portfolio project">
+  <title>Nova IT Solutions (demo)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="#" class="logo">Nova<span>IT</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#stats">Results</a>
+      <a href="#contact" class="btn small">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Demo company &middot; portfolio project</p>
+      <h1>Software, cloud and support for growing businesses</h1>
+      <p>A responsive company website built with plain HTML, CSS and JavaScript: accessible navigation, animated counters and a validated contact form.</p>
+      <a href="#contact" class="btn">Start a project</a>
+      <a href="#services" class="btn ghost">Our services</a>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <h2>Services</h2>
+    <div class="cards">
+      <article class="card reveal"><h3>Web development</h3><p>Fast, responsive websites and web apps.</p></article>
+      <article class="card reveal"><h3>Cloud setup</h3><p>Hosting, backups and deployment pipelines.</p></article>
+      <article class="card reveal"><h3>IT support</h3><p>Help desk, devices and network maintenance.</p></article>
+      <article class="card reveal"><h3>Data and reporting</h3><p>Dashboards that turn data into decisions.</p></article>
+    </div>
+  </section>
+
+  <section id="process" class="section alt">
+    <h2>How we work</h2>
+    <ol class="steps">
+      <li class="reveal"><strong>Discover</strong> Understand goals and users</li>
+      <li class="reveal"><strong>Design</strong> Wireframes and prototypes</li>
+      <li class="reveal"><strong>Build</strong> Short sprints with weekly demos</li>
+      <li class="reveal"><strong>Launch</strong> Deploy, train and support</li>
+    </ol>
+  </section>
+
+  <section id="stats" class="section">
+    <h2>Results (sample figures)</h2>
+    <div class="stats">
+      <div><span class="count" data-target="120">0</span><p>Projects delivered</p></div>
+      <div><span class="count" data-target="98">0</span><p>% on-time delivery</p></div>
+      <div><span class="count" data-target="24">0</span><p>Hour support</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="section alt">
+    <h2>Contact us</h2>
+    <form id="contact-form" novalidate>
+      <label>Name <input name="name" required minlength="2"></label>
+      <label>Email <input name="email" type="email" required></label>
+      <label>Service
+        <select name="service" required>
+          <option value="">Choose one</option>
+          <option>Web development</option><option>Cloud setup</option>
+          <option>IT support</option><option>Data and reporting</option>
+        </select>
+      </label>
+      <label>Message <textarea name="message" rows="4" required minlength="10"></textarea></label>
+      <button class="btn" type="submit">Send message</button>
+      <p id="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <footer>Demo website built during a web development internship. Brand and figures are placeholders.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
